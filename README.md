@@ -27,15 +27,11 @@ Coursework covering image processing, traditional computer vision, neural networ
 
 [View ITAI 1378 coursework](ComputerVision-ITAI1378/)
 
-### ITAI 2376 - Deep Learning
-
-Projects will be added.
 
 ## Featured Projects
 
 - MedBear Computer Vision Medication Verification
-- Chihuahua or Muffin CNN Classifier
-- Additional project to be added
+
 
 ## Contact
 
