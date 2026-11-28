@@ -39,6 +39,5 @@ Projects will be added.
 
 ## Contact
 
-- Email: [Add professional email]
-- LinkedIn: [Add LinkedIn]
+- Email: ElexisRobinson19@gmail.com
 - GitHub: https://github.com/Elexis-Robinson
