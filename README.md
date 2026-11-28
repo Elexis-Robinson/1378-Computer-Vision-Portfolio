@@ -30,8 +30,7 @@ Coursework covering image processing, traditional computer vision, neural networ
 
 ## Featured Projects
 
-- MedBear Computer Vision Medication Verification
-
+- [MedBear Computer Vision Medication Verification](Featured-Projects/)
 
 ## Contact
 
