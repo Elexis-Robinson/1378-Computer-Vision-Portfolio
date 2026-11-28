@@ -21,7 +21,9 @@ This repository section contains coursework completed for **ITAI 1378: Computer 
 - [L02 - Image Processing Fundamentals](./Labs/L02_Individual_ElexisRobinson_ITAI1378.docx)
 - [L03 - Using Classic ML in Computer Vision](./Labs/L03_A_ElexisRobinson_ITAI_1378.ipynb)
 - [L04 - Chihuahua or Muffin](./Labs/L04_Elexis_Robinson_ITAI1378..docx)
-- [L05 - Chihuahua or Muffin with CNN](./Labs/L05_Elexis_Robinson_ITAI1378.docx)
+- [L05 - Chihuahua or Muffin with CNN Reflection](./Labs/L05_Elexis_Robinson_ITAI1378.docx)
+- [L05 - CNN Notebook](./Labs/Lab05_CNN_Chihuahua_Muffin..ipynb)
+- [L08 - Vision-Language Models](./Labs/L08_Robinson_Elexis_ITAI1378.ipynb)
 
 ## Major Projects
 
